@@ -40,7 +40,7 @@ function App() {
 
     const animationControls = {
       duration: remainingTime,
-      ease: "linear",
+      easing: "linear",
       onComplete: () => setRunning(false),
     };
 
